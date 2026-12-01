@@ -16,7 +16,7 @@ NUM_FEATURES = ["year", "km_driven", "mileage", "engine", "max_power"]
 CAT_FEATURES = ["fuel", "seller_type", "transmission", "owner", "seats"]
 ALL_FEATURES = NUM_FEATURES + CAT_FEATURES
 
-st.set_page_config(page_title="Car Price Predictor", page_icon="🚗", layout="wide")
+st.set_page_config(page_title="Car price predictor", layout="wide")
 
 
 @st.cache_resource
@@ -33,8 +33,8 @@ def load_data():
 
 
 def main():
-    st.title("🚗 Предсказание стоимости автомобиля")
-    st.caption("Домашнее задание №1 — регрессия. Модель: Ridge на вещественных и категориальных признаках.")
+    st.title("Предсказание стоимости автомобиля")
+    st.caption("ДЗ №1 по ML: Ridge на числах и категориях. R2 на тесте — 0.645.")
 
     data = load_data()
     bundle = load_bundle()
