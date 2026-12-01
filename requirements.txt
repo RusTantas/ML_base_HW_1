@@ -1,0 +1,10 @@
+# Зависимости для ноутбука и Streamlit-приложения (HW1 base, ML)
+# Версия scikit-learn зафиксирована: model.pkl собран именно на ней.
+scikit-learn==1.9.1
+joblib>=1.4
+numpy>=2.0
+pandas>=2.2
+matplotlib>=3.8
+seaborn>=0.13
+streamlit>=1.40
+data-profiling>=4.16
